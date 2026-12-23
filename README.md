@@ -68,7 +68,7 @@ To test how the pipeline degrades on telephony-quality audio, each clean recordi
 
 | Call | Condition | WER vs. clean | Flags found | Flag recall | Risk |
 |---|---|---|---|---|---|
-| _fill from `data/benchmark.csv`_ | | | | | |
+| false_promise | clean | 0.0 | false_promise | 1.0 | 20 |
 
 **Observation:** key compliance phrases (for example the Hindi phrases for "interest waived" and "guarantee") were still transcribed correctly at 5 dB SNR in the false-promise call.
 
@@ -86,7 +86,7 @@ To test how the pipeline degrades on telephony-quality audio, each clean recordi
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/calltriage.git
+git clone https://github.com
 cd calltriage
 python -m venv venv
 # Windows: venv\Scripts\activate    |    macOS/Linux: source venv/bin/activate
